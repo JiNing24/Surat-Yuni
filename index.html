@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Untuk Yuni</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <audio id="song">
+        <source src="lowkey.mp3">
+    </audio>
+    <script>
+        window.addEventListener('click' , () => {
+            document.getElementById("song").play();
+        });
+    </script>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Dearest Yuni.</strong>
+                        <p>
+                            Happy Valentineee, kamu udah memasuki lapis ketiga dari kejutan valentine yang sudah kubuat. 
+                            Meski kadang kita beda pendapat dan berselisih aku tetap sayang kamu
+                            Love you Babe &#10084;&#65039;
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+   
+    <script>
+         for (let i = 0; i < 55; i++) {
+
+        const p = document.createElement("div");
+        p.className = "petal";
+
+        
+        p.style.left = Math.random() * 100 + "vw";
+
+  
+        p.style.background = `hsl(${340 + Math.random() * 20}, 80%, 85%)`;
+
+       
+        p.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+       
+        p.style.transform = `scale(${0.5 + Math.random()})`;
+
+       
+        p.style.opacity = Math.random();
+
+        document.body.appendChild(p);
+    }
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+    </script>
+</body>
+
+</html>
