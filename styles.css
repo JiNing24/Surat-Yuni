@@ -148,3 +148,75 @@
     transform: rotate(90deg);
     transition-delay: 0.4s;
   }
+/* ================= MOBILE VERSION ================= */
+@media (max-width: 600px) {
+
+  body {
+    padding: 20px;
+    height: 100vh;
+  }
+
+  .container {
+    height: 100vh;
+  }
+
+  /* Amplop lebih kecil */
+  .envelope-wrapper > .envelope {
+    width: 240px;
+    height: 180px;
+  }
+
+  /* Penutup amplop */
+  .envelope-wrapper > .envelope::before {
+    border-top: 100px solid var(--envelope-tab);
+    border-right: 120px solid transparent;
+    border-left: 120px solid transparent;
+  }
+
+  .envelope-wrapper > .envelope::after {
+    border-top: 100px solid transparent;
+    border-right: 120px solid var(--envelope-cover);
+    border-bottom: 80px solid var(--envelope-cover);
+    border-left: 120px solid var(--envelope-cover);
+  }
+
+  /* Surat */
+  .envelope > .letter {
+    width: 70%;
+    height: 85%;
+    right: 15%;
+    padding: 12px;
+  }
+
+  /* Text lebih readable */
+  .envelope > .letter > .text {
+    font-size: 12px;
+  }
+
+  /* ❤️ Heart tombol */
+  .heart {
+    width: 18px;
+    height: 18px;
+  }
+
+  .heart:before,
+  .heart:after {
+    width: 18px;
+    height: 18px;
+  }
+
+  .heart:before {
+    top: -9px;
+  }
+
+  .heart:after {
+    right: 9px;
+  }
+
+  /* Petal lebih kecil biar aesthetic */
+  .petal {
+    width: 14px;
+    height: 10px;
+  }
+}
+
