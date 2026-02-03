@@ -149,57 +149,22 @@
     transition-delay: 0.4s;
   }
 @media (max-width: 600px) {
+.heart {
+    position: absolute;
+    top: 50%;
+    right: 58%;
+    left: 50%;
+    bottom: 50%;
+    width: 15px;
+    height: 15px;
+    background: var(--heart-color);
+    z-index: 4;
+    transform: translate(-50%, -20%) rotate(45deg);
+    transition: transform 0.5s ease-in-out 1s;
+    box-shadow: 0 1px 6px var(--shadow-color);
+    cursor: pointer;
+  }
+  
 
-  body {
-    padding: 20px;
-    height: 100vh;
-  }
-  .container {
-    height: 100vh;
-  }
-  .envelope-wrapper > .envelope {
-    width: 240px;
-    height: 180px;
-  }
-  .envelope-wrapper > .envelope::before {
-    border-top: 100px solid var(--envelope-tab);
-    border-right: 120px solid transparent;
-    border-left: 120px solid transparent;
-  }
-  .envelope-wrapper > .envelope::after {
-    border-top: 100px solid transparent;
-    border-right: 120px solid var(--envelope-cover);
-    border-bottom: 80px solid var(--envelope-cover);
-    border-left: 120px solid var(--envelope-cover);
-  }
-  .envelope > .letter {
-    width: 70%;
-    height: 85%;
-    right: 15%;
-    padding: 12px;
-  }
-  .envelope > .letter > .text {
-    font-size: 12px;
-  }
-  .heart {
-    width: 18px;
-    height: 18px;
-  }
-  .heart:before,
-  .heart:after {
-    width: 18px;
-    height: 18px;
-  }
-  .heart:before {
-    top: -9px;
-  }
-  .heart:after {
-    right: 9px;
-  }
-  .petal {
-    width: 14px;
-    height: 10px;
-  }
-}
 
 
